@@ -1,0 +1,52 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\Desktop\\semana_13_Yordan\\EJercicio1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B134F3-6CCF-40DF-97B3-51823A5240EB}|..\\principal\\principal.csproj|c:\\users\\usuario\\desktop\\semana_13_yordan\\principal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0B134F3-6CCF-40DF-97B3-51823A5240EB}|..\\principal\\principal.csproj|c:\\users\\usuario\\desktop\\semana_13_yordan\\principal\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "estudiante.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\semana_13_Yordan\\principal\\estudiante.cs",
+              "RelativeDocumentMoniker": "..\\principal\\estudiante.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\semana_13_Yordan\\principal\\estudiante.cs",
+              "RelativeToolTip": "..\\principal\\estudiante.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAgwFUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T13:22:16.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\Desktop\\semana_13_Yordan\\principal\\Program.cs",
+              "RelativeDocumentMoniker": "..\\principal\\Program.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\Desktop\\semana_13_Yordan\\principal\\Program.cs",
+              "RelativeToolTip": "..\\principal\\Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwDoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T12:56:34.81Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
